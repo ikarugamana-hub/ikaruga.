@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git -C /root/projects status)",
+      "Bash(git -C /root/projects remote -v)",
+      "Bash(git -C /root/projects remote add origin https://github.com/ikarugamana-hub/ikaruga.git)"
+    ]
+  }
+}
